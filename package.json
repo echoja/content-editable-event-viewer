@@ -1,4 +1,5 @@
 {
+  "packageManager": "pnpm@12.24.0",
   "name": "content-editable-event-viewer",
   "private": true,
   "version": "0.0.0",
